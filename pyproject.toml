@@ -1,0 +1,24 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sphinx-plandalf"
+version = "1.0.0"
+description = "Buy buttons, inline Checkouts and Deadline timers for Sphinx"
+authors = [{name = "Mitchell Flindell", email = "hello@plandalf.com"}]
+requires-python = ">=3.12"
+dependencies = ["sphinx>=9.2,<10"]
+readme = "README.md"
+license = "MIT"
+keywords = ["sphinx", "plugin", "plandalf"]
+classifiers = ["Framework :: Sphinx :: Extension"]
+
+[project.urls]
+Homepage = "https://github.com/plandalf/sphinx-plandalf"
+
+[tool.hatch.build.targets.wheel]
+include = ["sphinx_plandalf.py"]
+
+[tool.hatch.build.targets.sdist]
+include = ["sphinx_plandalf.py", "test.py", "CHANGELOG.md", "logo.png"]
